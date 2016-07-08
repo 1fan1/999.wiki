@@ -1,7 +1,6 @@
 Welcome to the 999 wiki!
 
-好[http://o8rahzgeo.bkt.clouddn.com/image/jpg/jindu.jpg](http://o8rahzgeo.bkt.clouddn.com/image/jpg/jindu.jpg)
-http://o8rahzgeo.bkt.clouddn.com/image/jpg/jindu.jpg
+好
 ## 一
 ###  1
 
